@@ -4,7 +4,7 @@ How to send a notification?
 2. [Import PushWoosh Powershell module] (https://technet.microsoft.com/en-us/library/hh849725.aspx)
 3. Use Send-PushwooshMessage CmdLet
 
-```
+```powershell
 Import-Module -Name Pushwoosh
 New-PushwooshSession -ApiAccessToken 'YOUR_API_ACCESS_TOKEN' -ApplicationCode 'YOUR_APP_CODE' | Send-PushwooshMessage -Message 'Hello World' -PushTokenDevice 'YOUR_DEVICE_TOKEN'
 ```
