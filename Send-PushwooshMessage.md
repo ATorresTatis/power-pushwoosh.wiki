@@ -1,7 +1,7 @@
 How to send a notification?
 
-1. [Install PushWoosh Powershell module](https://msdn.microsoft.com/en-us/library/dd878350(v=vs.85).aspx)
-2. [Import PushWoosh Powershell module] (https://technet.microsoft.com/en-us/library/hh849725.aspx)
+1. [Install Pushwoosh Powershell module](https://msdn.microsoft.com/en-us/library/dd878350(v=vs.85).aspx)
+2. [Import Pushwoosh Powershell module] (https://technet.microsoft.com/en-us/library/hh849725.aspx)
 3. Use Send-PushwooshMessage CmdLet
 
 ```powershell
